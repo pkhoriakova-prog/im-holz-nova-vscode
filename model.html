@@ -30,11 +30,21 @@
       <a href="contact.html">Contact</a>
     </nav>
 
-    <p class="bb-site-lang">
-      <span class="bb-site-lang__current" aria-current="true">EN</span>
-      <span class="bb-site-lang__sep">/</span>
-      <span class="bb-site-lang__other">DE</span>
-    </p>
+    <div class="bb-site-header__tools">
+      <details class="bb-lang">
+        <summary class="bb-lang__current" aria-label="Site language: English">
+          <span>EN</span>
+          <span class="bb-lang__chevron" aria-hidden="true"></span>
+        </summary>
+        <div class="bb-site-lang bb-lang__list">
+          <span class="bb-site-lang__other" lang="de">DE</span>
+        </div>
+      </details>
+      <a class="bb-header-cta" href="contact.html">
+        <span class="bb-header-cta__icon" aria-hidden="true"></span>
+        <span class="bb-header-cta__label">Contact us</span>
+      </a>
+    </div>
 
     <button class="bb-nav-toggle" type="button"
             aria-expanded="false" aria-controls="primary-nav">

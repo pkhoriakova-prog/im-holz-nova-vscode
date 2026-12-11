@@ -24,7 +24,7 @@
 
   --gutter:         min(40px, 5vw);               /* 40px in both references   */
   --header-h:       84px;
-  --logo-h:         38px;
+  --logo-h:         42px;
 
   /* hero rhythm, kept proportional to the 1920 reference */
   --hero-top:       clamp(34px, 3.28vw, 74px);    /* header bottom -> H1 top   */
@@ -3702,3 +3702,4 @@ body > main{
 .bb-header-cta:focus-visible{background:transparent;color:var(--ink)}
 .bb-header-cta__icon{display:block;flex:0 0 auto;width:1.25em;height:calc(1.25em * 13.4 / 19.4);background:currentColor;-webkit-mask:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjIuMyA1LjMgMTkuNCAxMy40IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMyA2aDE4djEySDN6Ii8+PHBhdGggZD0iTTMgN2w5IDYuNUwyMSA3Ii8+PC9zdmc+") center / contain no-repeat;mask:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjIuMyA1LjMgMTkuNCAxMy40IiBmaWxsPSJub25lIiBzdHJva2U9IiMwMDAiIHN0cm9rZS13aWR0aD0iMS40IiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJNMyA2aDE4djEySDN6Ii8+PHBhdGggZD0iTTMgN2w5IDYuNUwyMSA3Ii8+PC9zdmc+") center / contain no-repeat}
 @media (max-width:1119px){.bb-header-cta{display:none}}
+@media (max-width:1119px){:root{--logo-h:38px}}
